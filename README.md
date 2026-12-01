@@ -68,8 +68,8 @@ Learning, experimenting, making mistakes, improving my approach, and building pr
 # My Direction
 
 My goal is to grow into a data professional who can move from a raw dataset to a clear analysis, explain the findings, and build solutions that are useful beyond the notebook.
-
-
 * Thanks for visiting my GitHub. Feel free to explore what I'm building.
-
 * Curiosity starts with a question. Data helps us find the answer.
+# A little about how I work
+
+I believe the best way to learn data is to work with real datasets, ask better questions, explore different approaches, and keep improving through practical projects.
